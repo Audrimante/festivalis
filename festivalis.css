@@ -1,0 +1,97 @@
+/* 1 */
+.menu {
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+}
+.menu ul {
+  display: flex;
+  list-style-type: none;
+  margin: 15px 45px 20px 55px;
+}
+.navbar-1 a {
+  text-decoration: none;
+  font-family: "raleway", sans-serif;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: black;
+  width: 148px;
+  height: 26px;
+  top: 44px;
+  left: 245px;
+}
+.navbar-1 a:hover {
+  color: blue;
+}
+.navbar-2 a {
+  display: inline-block;
+  margin: 0px 20px;
+  text-decoration: none;
+  font-family: "open sans", sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 100%;
+  letter-spacing: 1px;
+  color: black;
+}
+#color {
+  color: red;
+}
+.navbar-2 a:hover {
+  color: blue;
+}
+#color:hover {
+  color: blue;
+}
+/* 2 */
+.container {
+  display: flex;
+  width: 999px;
+  height: 500px;
+  top: 120px;
+  background-image: url(/NUOTRAUKOS/festivalis.jpg);
+  background-size: contain;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+.about {
+  color: white;
+}
+.name {
+  font-family: "raleway" sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+.info {
+  font-family: "open sans" sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 30px;
+}
+.btn-group {
+  display: flex;
+}
+.btn {
+  padding: 5px 25px;
+  font-family: "open sans" sans-serif;
+  font-size: 10px;
+  border-radius: 0%;
+  margin: 0%;
+}
+.btn-first {
+  background-color: #eb5757;
+  color: white;
+}
+.btn-second {
+  background-color: white;
+  color: #eb5757;
+}
